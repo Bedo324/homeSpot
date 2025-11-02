@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833340632887",
+    "project_id": "rentapp-f747d",
+    "storage_bucket": "rentapp-f747d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833340632887:android:d844598baa6bed6d3574b2",
+        "android_client_info": {
+          "package_name": "com.example.rent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKKmb3T7MU55Dxv0ylf3YjUwMDWzINvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
